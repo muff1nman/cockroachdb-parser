@@ -3025,7 +3025,7 @@ func (t *T) collatedStringTypeSQL(isArray bool) string {
 // stringTypeSQL returns the visible type name plus any width specifier for the
 // STRING/COLLATEDSTRING type.
 func (t *T) stringTypeSQL() string {
-	typName := "STRING"
+	typName := "TEXT"
 	switch t.Oid() {
 	case oid.T_varchar:
 		typName = "VARCHAR"
